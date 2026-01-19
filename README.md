@@ -5,6 +5,7 @@ This project provides an implementation for “Dynamic Low-Rank and Sparse Prior
 If you want to use your own dataset, adjust the file path in **data_path**.
 
 If this code or part of it is helpful to you, please cite the following paper.
+
 @article{lin2023dynamic,
   title={Dynamic low-rank and sparse priors constrained deep autoencoders for hyperspectral anomaly detection},
   author={Lin, Sheng and Zhang, Min and Cheng, Xi and Shi, Lei and Gamba, Paolo and Wang, Hai},
