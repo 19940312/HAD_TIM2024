@@ -80,7 +80,7 @@ def main(data_path):
 
 if __name__ == "__main__":
 
-    data_path = "abu-airport-2.mat"
+    data_path = "Los Angeles.mat"
     detector, results, eval_results = main(data_path=data_path)
 
     # Save model
